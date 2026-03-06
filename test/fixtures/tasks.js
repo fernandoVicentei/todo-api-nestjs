@@ -1,0 +1,58 @@
+import { Types } from 'mongoose';
+
+module.exports = [
+  {
+    _id: new Types.ObjectId('64f000000000000000000001'),
+    title: 'Testing usando mongodb memory',
+    description: 'Pruebas con entorno simulado',
+    code: 'ref-create',
+    statusId: 1,
+    createdAt: new Date('2025-12-31T00:00:00.000Z'),
+    updatedAt: new Date('2026-01-01T00:00:00.000Z'),
+  },
+  {
+    _id: new Types.ObjectId('64f000000000000000000002'),
+    title: 'Testing usando querys',
+    code: 'ref1',
+    description: 'Pruebas con entorno simulado',
+    statusId: 1,
+    createdAt: new Date('2025-12-31T00:00:00.000Z'),
+    updatedAt: new Date('2026-01-01T00:00:00.000Z'),
+  },
+  {
+    _id: new Types.ObjectId('64f000000000000000000003'),
+    title: 'Testing usando querys 2',
+    code: 'ref2',
+    description: 'Pruebas con entorno simulado',
+    statusId: 2,
+    createdAt: new Date('2025-12-31T00:00:00.000Z'),
+    updatedAt: new Date('2026-01-01T00:00:00.000Z'),
+  },
+  {
+    _id: new Types.ObjectId('64f000000000000000000004'),
+    title: 'Test para busquedas por textos xyz',
+    code: 'ref-test1',
+    description: 'Pruebas con entorno simulado',
+    statusId: 1,
+    createdAt: new Date('2025-12-31T00:00:00.000Z'),
+    updatedAt: new Date('2026-01-01T00:00:00.000Z'),
+  },
+  {
+    _id: new Types.ObjectId('64f000000000000000000005'),
+    title: 'Test para busquedas por textos 2',
+    code: 'ref-test2',
+    description: 'Pruebas con entorno simulado',
+    statusId: 1,
+    createdAt: new Date('2025-12-31T00:00:00.000Z'),
+    updatedAt: new Date('2026-01-01T00:00:00.000Z'),
+  },
+  {
+    _id: new Types.ObjectId('64f000000000000000000006'),
+    title: 'Test finalizado',
+    code: 'ref-test3',
+    description: 'Pruebas con entorno simulado',
+    statusId: 3,
+    createdAt: new Date('2025-12-31T00:00:00.000Z'),
+    updatedAt: new Date('2026-01-01T00:00:00.000Z'),
+  },
+];
