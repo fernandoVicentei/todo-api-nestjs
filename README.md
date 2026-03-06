@@ -32,7 +32,7 @@ Crear una **API REST** que funcione como medio para guardar la información de l
 
 - **Nombre de la base de datos:**
   ```text
-  todo-list-thinkin
+  todo-list
   ```
 
 - **Host y puerto:**
